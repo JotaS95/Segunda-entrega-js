@@ -1,0 +1,112 @@
+/* Estilos body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d8dfe7;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor {
+    background-color: rgba(255, 255, 255, 0.568);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+h1, h3 {
+    text-align: center;
+    text-decoration: underline;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    border: 1px solid rgb(32, 31, 31);
+}
+
+.balance-total {
+    background-color: #cbdaca;
+    padding: 25px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Sección de Configuración */
+.seccion-configuracion {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #cbdaca;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.contenedor-presupuesto {
+    display: flex;
+    gap: 10px;
+}
+
+.contenedor-presupuesto input {
+    flex-grow: 1;
+}
+
+.btn-peligro {
+    background-color: #ff9800;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.btn-peligro:hover {
+    background-color: #e68a00;
+}
+
+#presupuesto-valor {
+    color: #007bff;
+}
+
+/* Tarjetas */
+.tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.tipo-gasto { color: #dc3545; font-weight: bold; }
+.tipo-ingreso { color: #28a745; font-weight: bold; }
+
+.btn-borrar {
+    background-color: #ff4d4d;
+    padding: 5px 10px;
+    font-size: 12px;
+}
